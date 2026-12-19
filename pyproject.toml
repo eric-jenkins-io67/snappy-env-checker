@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snappy-env-checker"
+version = "0.4.3"
+description = "Lightweight Python CLI utility (e7b23e) for env checker with clean stdout formatting."
+authors = [{ name = "eric-jenkins-io67" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"

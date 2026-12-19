@@ -1,0 +1,11 @@
+# eric-jenkins-io67 local ignores (e7b23e)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.coverage
